@@ -184,6 +184,12 @@ python3 build/test/functional/tool_cli_completion.py --overwrite
 
 ## Adding a backport
 
+A fix already merged in Core normally goes straight into the spec, without a PR on `bitcoinknots/bitcoin`. Open a PR only if the backport needed enough refactoring or rework that it should get more review. Either way it goes through the checks below. Without a Knots PR, the line uses the Core PR number, names your backport branch, and points `last=` at the Core PR head, so the update check watches the Core PR:
+
+```text
+	36218 privkeyio/darwin_no_pipe2-29						last=9c7748315d3
+```
+
 Check a backport against the upstream PR before its line goes into a spec, and again whenever its `last=` moves. The maintainer reviews the backport by diffing it against upstream, so every difference he finds that the comment does not explain costs a review round.
 
 1. List the upstream PR's commits and the backport's commits and compare them one by one with `git range-diff <upstream head>~<N>..<upstream head> <merge-base of the branch and the Core tag>..<branch>`, where `<N>` is the number of commits in the PR. Check that no upstream commit is missing.
