@@ -614,6 +614,12 @@ TM	35691 privkeyio/rm_dnsseed_sipa-29.4		cb2d3c626d7	last=d9080639804
 		# Without the contrib/seeds/README.md change, left to the Knots seed branches
 	35878 secfix_inv_dedup-27
 TM	36218 privkeyio/darwin_no_pipe2-29			3428b70f76c	last=9c7748315d3
+	36716 privkeyio/select_err_connecting-29.5				last=97e3c956229
+		# Backport of #36716, with 29.x's Sock::RECV/SEND/ERR names
+	36894 privkeyio/disconnect_misbehaving_only-29.5		last=d63068c58ec
+		# Without the disconnect_private_broadcast cleanup, which 29.x does not have
+	37098 privkeyio/achownodes_org-29.5						last=ef4d0aa3cd0
+		# Without the contrib/seeds/README.md change, left to the Knots seed branches
 	-     fix_qt_sync_pct_truncate-28			a0ad1b1b55d	last=a3dac13371c origin-pull-g/935/head
 		# Rewrote from gui#935 to avoid floating point rounding at any stage
 	-     fix_rpccookieperms_early				41ce15a8a98

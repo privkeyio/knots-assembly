@@ -713,6 +713,12 @@ NM	32187 zmq_devirtual_destructor-0.12
 		# Without the contrib/seeds/README.md change, left to the Knots seed branches
 	35878 secfix_inv_dedup-27
 	36218 privkeyio/darwin_no_pipe2-29						last=9c7748315d3
+	Triage: 36716 privkeyio/select_err_connecting-29.5		last=97e3c956229
+		# Backport of #36716, with 29.x's Sock::RECV/SEND/ERR names
+	36894 privkeyio/disconnect_misbehaving_only-29.5		last=d63068c58ec
+		# Without the disconnect_private_broadcast cleanup, which 29.x does not have
+	37098 privkeyio/achownodes_org-29.5						last=ef4d0aa3cd0
+		# Without the contrib/seeds/README.md change, left to the Knots seed branches
 	-     fix_qt_sync_pct_truncate-28						last=a3dac13371c origin-pull-g/935/head
 		# Rewrote from gui#935 to avoid floating point rounding at any stage
 	-     fix_rpccookieperms_early-28+knots		dec38cfcc7b	last=e49dfac3241 fix_rpccookieperms_early
